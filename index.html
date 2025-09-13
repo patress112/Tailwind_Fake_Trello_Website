@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="public/css/style.css"/>
+    <title>Trello</title>
+  </head>
+  <body>
+    <h1 class="bg-purple-500 font-extrabold text-6xl text-center text-lime-400">Fake Trello Static App</h1>
+
+    <main class="flex min-h-screen bg-purple-500">
+      
+      
+      
+      <div class="flex items-start w-screen py-10 px-4 overflow-x-scroll">
+        <div id="overlay" class="fixed top-0 left-0 w-full h-screen bg-black opacity-70 z-10"></div>
+          
+          <!-- GAMES-->
+          <section class="list">
+            <header>
+              <h3 class="heading">POPULAR GAMES</h3>
+            </header>
+
+            <ul>
+              <li class="card">
+                <div class="p-3">
+                  <p>
+                    Lost Cities
+                  </p>
+                </div>
+              </li>
+              <li class="card">
+                <div class="p-3">
+                  <p>
+                    LoLko
+                  </p>
+                </div>
+              </li>
+              <li class="card">
+                <div class="p-3">
+                  <aside class="flex mb-1.5">
+                    <span class="w-8 h-2 mr-2 rounded-full bg-yellow-300"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-blue-300"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-red-400"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-green-300"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-purple-400"></span>
+                  </aside>
+                  <p>
+                    Pokemon Go
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <footer>
+              <a class="add-item" href="#">
+                Add a card...
+              </a>
+            </footer>
+          </section>
+           
+          
+
+          <!-- HOBBY LIST -->
+           <section class="list">
+            <header>
+              <h3 contenteditable="" class="heading outline-none">HOBBYS</h3>
+            </header>
+
+            <ul>
+              <li class="card">
+                <figure class="flex items-start max-h-52 sm:max-h-36 border-b border-gray-200 overflow-hidden rounded-t-2xl">
+                  <img src="./img/avengers_infinity_war.jpg" alt="infinity_war_banner">
+                </figure>                
+                <div class="p-3">
+                  <p>
+                    INFINITY WAR najlepší MCU film (po Winter Soldierovi)
+                  </p>
+                  <footer class="flex mt-2 text-xs text-white">
+                    <a class="py-1 px-1.5 mr-1.5  bg-gray-500 rounded opacity-50 hover:opacity-100 transition:opacity duration-1000" href="#">Very</a>
+                    <a class="py-1 px-1.5 mr-1.5 bg-gray-500 rounded opacity-50 hover:opacity-100 transition:opacity duration-1000" href="#">Dangerous</a>
+                    <a class="py-1 px-1.5 mr-1.5 bg-gray-500 rounded opacity-50 hover:opacity-100 transition:opacity duration-1000" href="#">Boy</a>
+                  </footer>
+                </div>
+              
+              </li>
+              <li class="card">
+                <figure class="flex items-end max-h-52 sm:max-h-36 border-b border-gray-200 overflow-hidden rounded-t-2xl">
+                  <img src="./public/img/marvel.png" alt="marvel_logo">
+                </figure>         
+                <div class="p-3">
+                                    <aside class="flex mb-1.5">
+                    <span class="w-8 h-2 mr-2 rounded-full bg-yellow-300"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-blue-300"></span>
+                  </aside>
+                  <p>
+                    MCU už nie je to, čo býval 😢
+                  </p>
+                </div>
+              </li>
+              <li class="card">
+                <div class="p-3">
+                  <aside class="flex mb-1.5">
+                    <span class="w-8 h-2 mr-2 rounded-full bg-green-300"></span>
+                  </aside>
+                  <p>
+                    Vašo je legenda ❤ 
+                  </p>
+                  <footer class="flex mt-2 text-xs text-white">
+                    <a class="py-1 px-1.5 mr-1.5  bg-gray-500 rounded opacity-50 hover:opacity-100 transition:opacity duration-1000" href="#">✝</a>
+                    <a class="py-1 px-1.5 mr-1.5 bg-gray-500 rounded opacity-50 hover:opacity-100 transition:opacity duration-1000" href="#">❤</a>
+                    <a class="py-1 px-1.5 mr-1.5 bg-gray-500 rounded opacity-50 hover:opacity-100 transition:opacity duration-1000" href="#">😢</a>
+                  </footer>
+                </div>
+              </li>
+            </ul>
+
+            <footer>
+              <form action="">
+                <textarea class="card w-full p-3 border-t border-l border-gray-300 rounded outline-none shadow-inner" name="" id="" rows="3"></textarea>
+
+                <div class="flex mt-1 items-center">
+                  <button class="btn">Add card</button>
+                  <a class="ml-0.5 p-1 text-gray-600 hover:text-red-700" href="#">               
+                    <svg class="w-6 h-6  mx-2 fill-current" x="0px" y="0px" width="100" height="100" viewBox="0 0 24 24">
+                      <path d="M 4.7070312 3.2929688 L 3.2929688 4.7070312 L 10.585938 12 L 3.2929688 19.292969 L 4.7070312 20.707031 L 12 13.414062 L 19.292969 20.707031 L 20.707031 19.292969 L 13.414062 12 L 20.707031 4.7070312 L 19.292969 3.2929688 L 12 10.585938 L 4.7070312 3.2929688 z"></path>
+                    </svg>
+                  </a>
+                  
+                </div>
+                
+                
+              </form>
+            </footer>
+
+          </section>
+
+          <!-- BRAIN THOUGHTS -->
+          <section class="list">
+            <header>
+              <h3 class="heading">BRAIN THOUGHTS</h3>
+            </header>
+
+            <ul>
+              <li class="card">
+                <div class="p-3">
+                  <aside class="flex mb-1.5">
+                    <span class="w-8 h-2 mr-2 rounded-full bg-purple-400"></span>
+                  </aside>
+                  <p>
+                    Tie dnešné deti sú hrozne malé... alebo my sme väčší
+                  </p>
+                </div>
+              </li>
+              <li class="card">
+                <div class="p-3">
+                  <p>
+                    Bolí ma hlava... asi som nemal toľko padať z oblakov
+                  </p>
+                </div>
+              </li>
+              <li class="card relative z-20"">
+                <div class="p-3">
+                  <aside class="flex mb-1.5">
+                    <span class="w-8 h-2 mr-2 rounded-full bg-yellow-300"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-blue-300"></span>
+                    <span class="w-8 h-2 mr-2 rounded-full bg-red-400"></span>
+                  </aside>
+                  <p>
+                    Čo tak dať babičkám na MDŽ karafiát? Možno ma začnú mať tiež rady rovnako ako súdruha Fica
+                  </p>                  
+                </div>
+                <!-- POP UP -->
+                <ul id="popup" class="w-40 ml-2 text-sm text-white font-semibold sm:absolute top-0 left-80 sm:m-0">
+                  <li class=" flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="current" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 0 0 3 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 0 0 5.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 0 0 9.568 3Z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6Z" />
+                    </svg>
+
+                    <a class="ml-2 px-3 py-2.5 mb-1.5 rounded bg-black opacity-60 hover:opacity-100 transition hover:translate-x-1 transition duration-300 ease-in" href="#">Edit labels</a>
+                  </li>
+                  <li class=" flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="current" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6 6.878V6a2.25 2.25 0 0 1 2.25-2.25h7.5A2.25 2.25 0 0 1 18 6v.878m-12 0c.235-.083.487-.128.75-.128h10.5c.263 0 .515.045.75.128m-12 0A2.25 2.25 0 0 0 4.5 9v.878m13.5-3A2.25 2.25 0 0 1 19.5 9v.878m0 0a2.246 2.246 0 0 0-.75-.128H5.25c-.263 0-.515.045-.75.128m15 0A2.25 2.25 0 0 1 21 12v6a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-6c0-.98.626-1.813 1.5-2.122" />
+                    </svg>
+                    <a class="ml-2 px-3 py-2.5 mb-1.5 rounded bg-black opacity-60 hover:opacity-100 transition hover:translate-x-1 transition duration-300 ease-in" href="#">Edit tag</a>
+                  </li>
+                  <li class=" flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="current" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m20.25 7.5-.625 10.632a2.25 2.25 0 0 1-2.247 2.118H6.622a2.25 2.25 0 0 1-2.247-2.118L3.75 7.5m8.25 3v6.75m0 0-3-3m3 3 3-3M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z" />
+                    </svg>
+                    <a class="ml-2 px-3 py-2.5 mb-1.5 rounded bg-black opacity-60 hover:opacity-100 transition hover:translate-x-1 transition duration-300 ease-in" href="#">Archive</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+
+            <footer>
+              <a class="add-item" href="#">
+                Add a card...
+              </a>
+            </footer>
+
+          </section>
+
+          <!-- ADD NEW LIST-->
+          <form class="shrink-0 sm:w-80 sm:mx-4 sm:mb-0 sm:pr-8 text-gray-800 font-bold" action="">
+            <input class="w-full rounded-lg p-2.5 bg-white opacity-50 focus:opacity-100 placeholder-black focus:placeholder-gray-600 outline-none focus:shadow-xl" type="text" placeholder="Add another list">
+          </form>
+      </div>
+
+    </main>
+
+    <!-- TAILWIND PLAYGROUND -->
+
+
+      <!--
+      Welcome to Tailwind Play, the official Tailwind CSS playground!
+
+      Everything here works just like it does when you're running Tailwind locally with a real build pipeline. You can customize your theme, use features like `@utility`, or even add third-party plugins using `@plugin`.
+
+      Feel free to play with this example if you're just learning, or trash it and start from scratch if you know enough to be dangerous. Have fun!
+      -->
+      <div id="patejdl" class="relative grid min-h-screen grid-cols-[1fr_2.5rem_auto_2.5rem_1fr] grid-rows-[1fr_1px_auto_1px_1fr] bg-gradient-to-r from-red-600 to-pink-400 [--pattern-fg:var(--color-blue-950)]/5 dark:bg-blue-950 dark:[--pattern-fg:var(--color-white)]/10">
+        <div class="col-start-3 row-start-3 flex max-w-lg flex-col bg-blue-100 p-2 dark:bg-white/10 my-3">
+          <div class="rounded-xl bg-white p-10 text-sm/7 text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+            <img src="/public/img/vaso_patejdl.jpg" class="sm:h-50 rounded-2xl mx-auto mb-11.5 h-6 dark:hidden" alt="Tailwind Play" />
+            <img src="/img/logo-dark.svg" class="mb-11.5 h-6 not-dark:hidden" alt="Tailwind Play" />
+            <div class="space-y-6 mb-5">
+              
+              <p>An advanced online playground for Tailwind CSS, including support for things like:</p>
+              <ul class="space-y-3">
+                <li class="flex">
+                  <svg class="h-[1lh] w-5.5 shrink-0" viewBox="0 0 22 22" fill="none" stroke-linecap="square">
+                    <circle cx="11" cy="11" r="11" class="fill-sky-400/25" />
+                    <circle cx="11" cy="11" r="10.5" class="stroke-sky-400/25" />
+                    <path d="M8 11.5L10.5 14L14 8" class="stroke-sky-800 dark:stroke-sky-300" />
+                  </svg>
+                  <p class="ml-3">
+                    Customizing your theme with
+                    <code class="font-mono font-medium text-blue-950 dark:text-white">@theme</code>
+                  </p>
+                </li>
+                <li class="flex">
+                  <svg class="h-[1lh] w-5.5 shrink-0" viewBox="0 0 22 22" fill="none" stroke-linecap="square">
+                    <circle cx="11" cy="11" r="11" class="fill-sky-400/25" />
+                    <circle cx="11" cy="11" r="10.5" class="stroke-sky-400/25" />
+                    <path d="M8 11.5L10.5 14L14 8" class="stroke-sky-800 dark:stroke-sky-300" />
+                  </svg>
+                  <p class="ml-3">
+                    Adding custom utilities with
+                    <code class="font-mono font-medium text-blue-950 dark:text-white">@utility</code>
+                  </p>
+                </li>
+                <li class="flex">
+                  <svg class="h-[1lh] w-5.5 shrink-0" viewBox="0 0 22 22" fill="none" stroke-linecap="square">
+                    <circle cx="11" cy="11" r="11" class="fill-sky-400/25" />
+                    <circle cx="11" cy="11" r="10.5" class="stroke-sky-400/25" />
+                    <path d="M8 11.5L10.5 14L14 8" class="stroke-sky-800 dark:stroke-sky-300" />
+                  </svg>
+                  <p class="ml-3">
+                    Adding custom variants with
+                    <code class="font-mono font-medium text-blue-950 dark:text-white">@variant</code>
+                  </p>
+                </li>
+                <li class="flex">
+                  <svg class="h-[1lh] w-5.5 shrink-0" viewBox="0 0 22 22" fill="none" stroke-linecap="square">
+                    <circle cx="11" cy="11" r="11" class="fill-sky-400/25" />
+                    <circle cx="11" cy="11" r="10.5" class="stroke-sky-400/25" />
+                    <path d="M8 11.5L10.5 14L14 8" class="stroke-sky-800 dark:stroke-sky-300" />
+                  </svg>
+                  <p class="ml-3">Code completion with instant preview</p>
+                </li>
+              </ul>
+              <p>Perfect for learning how the framework works, prototyping a new idea, or creating a demo to share online.</p>
+            </div>
+            <!-- 
+            SPOTIFY PLAYER 
+            -->
+            <iframe id="spotifyPlayer" style="opacity:0; transition: opacity 0.5s;" 
+              src="https://open.spotify.com/embed/track/71NJYj13e4DxYnlYsXpxo0" 
+              width="300" height="380" frameborder="0" 
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+            </iframe>
+            <hr class="my-6 w-full border-(--pattern-fg)" />
+            <p class="mb-3">Want to dig deeper into Tailwind?</p>
+            <p class="font-semibold">
+              <a href="https://tailwindcss.com/docs" class="text-blue-950 underline decoration-sky-400 underline-offset-3 hover:decoration-2 dark:text-white">Read the docs &rarr;</a>
+            </p>
+          </div>
+        </div>
+        <div class="relative -right-px col-start-2 row-span-full row-start-1 border-x border-x-(--pattern-fg) bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] bg-fixed"></div>
+        <div class="relative -left-px col-start-4 row-span-full row-start-1 border-x border-x-(--pattern-fg) bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] bg-fixed"></div>
+        <div class="relative -bottom-px col-span-full col-start-1 row-start-2 h-px bg-(--pattern-fg)"></div>
+        <div class="relative -top-px col-span-full col-start-1 row-start-4 h-px bg-(--pattern-fg)"></div>
+      </div>
+
+            
+      <!--
+      JS CODE FOR STARTING A TRACK
+      -->
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const player = document.getElementById("spotifyPlayer");
+          const section = document.getElementById("patejdl");
+
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                player.style.opacity = 1; 
+                // autoplay tu nebude fungovať kvôli obmedzeniam, 
+                // užívateľ musí kliknúť na "play" vo widgete
+              }
+            });
+          }, { threshold: 0.5 });
+
+          observer.observe(section);
+        });
+      </script>
+ 
+  
+  </body>
+</html>
